@@ -1,0 +1,14 @@
+# Carpetas generadas por la compilación
+bin/
+obj/
+
+# Configuración local de VS/VS Code
+.vscode/
+*.user
+*.suo
+
+# Archivos temporales y del sistema
+*.log
+*.tmp
+*.cache
+Thumbs.db
